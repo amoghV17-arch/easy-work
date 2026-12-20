@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.pyright/
+build/
+dist/
+*.spec.bak
+
+# Node and Rust
+node_modules/
+target/
+apps/desktop/dist/
+
+# Models are downloaded by tools/fetch_models.py, hashes live in models/models.lock.json
+models/*.task
+models/*.onnx
+models/*.bin
+
+# Local data and recordings (landmark sessions can be attached to bug reports by hand)
+recordings/
+*.sqlite
+*.db
+
+# Built engine for the sidecar
+apps/desktop/src-tauri/binaries/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets and signing keys
+.env
+*.pfx
+*.key
+*.pem
