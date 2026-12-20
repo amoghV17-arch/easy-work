@@ -4,13 +4,13 @@ Updated by the `ew-milestone-done` skill. The plan is `MASTER-PLAN.md`. Gates ar
 
 ## Current focus
 
-Milestone: M0 Bootstrap (in progress)
+Milestone: M0 Bootstrap (done). M1 Technical spike is next.
 
 ## Milestones
 
 | Id | Name | Status | Finished | Notes |
 |---|---|---|---|---|
-| M0 | Bootstrap | in progress | | Local checks and desktop launch pass. GitHub CI has not run because the branch is not published. |
+| M0 | Bootstrap | done | 2026-12-20 | Local checks and desktop launch pass. [Windows CI passed](https://github.com/amoghV17-arch/easy-work/actions/runs/50644030566). |
 | M1 | Technical spike | not started | | Gate G0 is judged here |
 | M2 | Engine core | not started | | |
 | M3 | Air mouse | not started | | Gate G1 is judged here |

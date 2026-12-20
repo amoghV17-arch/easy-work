@@ -1,7 +1,7 @@
 ---
 milestone: M00
 title: Bootstrap
-status: draft
+status: done
 created: 2026-12-20
 ---
 
