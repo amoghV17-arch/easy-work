@@ -37,7 +37,7 @@ def run(cmd: list[str]) -> str | None:
     if exe is None:
         return None
     try:
-        out = subprocess.run(cmd, capture_output=True, text=True, timeout=60)
+        out = subprocess.run([exe, *cmd[1:]], capture_output=True, text=True, timeout=60)
     except (OSError, subprocess.TimeoutExpired):
         return None
     text = (out.stdout or out.stderr).strip().splitlines()

@@ -4,13 +4,13 @@ Updated by the `ew-milestone-done` skill. The plan is `MASTER-PLAN.md`. Gates ar
 
 ## Current focus
 
-Milestone: M0 Bootstrap (not started)
+Milestone: M0 Bootstrap (in progress)
 
 ## Milestones
 
 | Id | Name | Status | Finished | Notes |
 |---|---|---|---|---|
-| M0 | Bootstrap | not started | | |
+| M0 | Bootstrap | in progress | | Local checks and desktop launch pass. GitHub CI has not run because the branch is not published. |
 | M1 | Technical spike | not started | | Gate G0 is judged here |
 | M2 | Engine core | not started | | |
 | M3 | Air mouse | not started | | Gate G1 is judged here |
@@ -42,10 +42,11 @@ Status values: not started, in progress, done, optional, separate track.
 | ADR | Title | Status |
 |---|---|---|
 | 0001 | Stack and process model | proposed |
+| 0002 | TypeScript compatibility | accepted |
 
 ## Learning
 
-Cards written: 0. Run `just learn-due` for cards to review.
+Cards written: 19. Run `just learn-due` for cards to review.
 
 ## Open questions for the owner
 

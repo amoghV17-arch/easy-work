@@ -2,7 +2,7 @@
 
 A starter repo for EASY-WORK: a local-first Windows interaction layer that turns a webcam (and later a microphone and other sensors) into an air mouse, gestures and per-app actions. The air mouse is the core, and nothing else gets built until it is reliable.
 
-This kit contains the plan, the rules for your coding agent, a set of workflow skills, a task runner, and a learning log that grows with the build. It has no application code yet. Milestone M0 creates that.
+The repository contains the project plan, workflow skills, a task runner, and the initial engine and desktop skeletons. The air mouse is not implemented yet.
 
 ## What is in it
 
@@ -21,11 +21,10 @@ This kit contains the plan, the rules for your coding agent, a set of workflow s
 
 ## Start
 
-1. Make a new folder, run `git init`, copy this kit into it, and open it as the workspace in Antigravity or Codex.
-2. Install `just` (`winget install --id Casey.Just --exact`), then run `just doctor` and install whatever it lists as missing.
-3. Open a fresh conversation and write: `Use the ew-milestone-start skill for M0.` In Antigravity you can type `/ew-milestone-start M0`.
-4. Read the brief and the task plan, approve or change it, then paste the M0 prompt from section 22 of the plan.
-5. Finish with `ew-milestone-test` and `ew-milestone-done M0`. Read the learning cards it writes.
+1. Install the tools listed by `just doctor`, including the Microsoft C++ Build Tools and WebView2 required by Tauri on Windows.
+2. Run `uv sync --project engine` and `pnpm --dir apps/desktop install`.
+3. Run `just check` for the local checks. Run `just dev` to open the desktop skeleton.
+4. Read `docs/PROGRESS.md` before starting the next milestone and follow the milestone workflow in the plan.
 
 ## Two things to know
 

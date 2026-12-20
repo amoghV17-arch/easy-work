@@ -5,6 +5,7 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 .pyright/
+.cache/
 build/
 dist/
 *.spec.bak
@@ -13,6 +14,7 @@ dist/
 node_modules/
 target/
 apps/desktop/dist/
+apps/desktop/src-tauri/gen/
 
 # Models are downloaded by tools/fetch_models.py, hashes live in models/models.lock.json
 models/*.task
