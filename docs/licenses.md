@@ -16,4 +16,4 @@ Checked 2026-12-20. Proposed components are not necessarily installed or approve
 | Whisper code and weights | MIT | [Project license](https://github.com/openai/whisper#license) |
 | whisper.cpp | MIT | [Project license](https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE) |
 
-The lockfiles list the dependencies resolved for M0. This inventory does not yet audit each transitive dependency or establish the license of EASY-WORK itself.
+EASY-WORK is licensed under the MIT License; see [LICENSE](../LICENSE). The lockfiles list the dependencies resolved for M0. This inventory does not yet audit each transitive dependency.
