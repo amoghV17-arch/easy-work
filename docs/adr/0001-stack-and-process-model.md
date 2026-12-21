@@ -1,6 +1,6 @@
 # ADR 0001: Stack and process model
 
-Status: proposed (becomes accepted or changes at gate G0, after the M1 spike)
+Status: accepted at G0, with the deferrals in ADR 0003
 Date: 2026-12-17
 
 ## Context
@@ -18,7 +18,7 @@ Details are in MASTER-PLAN sections 4 and 5.
 
 ## Decision
 
-Python 3.12 engine with MediaPipe Hand Landmarker and a `ctypes` SendInput injector. Tauri 2 shell and React with TypeScript UI. Shell and engine talk over JSON lines on the engine's stdin and stdout. The pointer fast path runs inside the engine with no IPC. Voice runs in a separate worker process when it arrives. SQLite stores settings and bindings. This is proposed until the spike gives numbers.
+Python 3.12 engine with MediaPipe Hand Landmarker and a `ctypes` SendInput injector. Tauri 2 shell and React with TypeScript UI. Shell and engine talk over JSON lines on the engine's stdin and stdout. The pointer fast path runs inside the engine with no IPC. Voice runs in a separate worker process when it arrives. SQLite stores settings and bindings. The owner accepted this stack at G0 with the deferrals recorded in ADR 0003.
 
 ## Consequences
 
@@ -34,4 +34,4 @@ Python 3.12 engine with MediaPipe Hand Landmarker and a `ctypes` SendInput injec
 
 ## Evidence
 
-To be filled from `docs/benchmarks/` and `docs/spikes/` after M1.
+M1 evidence is summarized in [the spike findings](../spikes/m1.md) and [G0 review](../spikes/m1-g0-review.md). The results show working capture and pointer movement, but performance varied and the clean-account installation remains unverified. The owner passed G0 and deferred that installation test and missing performance measurements in [ADR 0003](0003-defer-g0-evidence.md).

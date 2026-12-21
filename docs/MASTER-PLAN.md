@@ -1336,6 +1336,8 @@ There are no dates because you have no deadline. Effort uses relative sizes: S (
 
 Gate G0, stack freeze (after M1). Pass when: the spike measured capture, tracking and software latency on your machine with at least two camera backends, the budget numbers in section 9.1 are replaced with measured ones, the packaging approach (PyInstaller with Tauri) built and ran on a clean Windows account, handedness and colour order conventions are written down, and five people have seen the spike. Then ADR 0001 changes from proposed to accepted, or the stack changes.
 
+M1 adjustment: the owner passed G0 with the clean-account installation and missing performance measurements deferred, as recorded in [ADR 0003](adr/0003-defer-g0-evidence.md). The clean install remains a release-readiness check, and missing performance measurements remain relevant to G1.
+
 Gate G1, air mouse reliability (after M3). Nothing in M4 onward starts until this passes. The thresholds are my starting values and are not industry standards. Change them only through an ADR with data.
 
 | Check | Threshold |
