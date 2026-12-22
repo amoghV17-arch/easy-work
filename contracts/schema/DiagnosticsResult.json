@@ -1,0 +1,132 @@
+{
+  "$defs": {
+    "LatencySummary": {
+      "properties": {
+        "tracking_ms": {
+          "title": "Tracking Ms",
+          "type": "number"
+        },
+        "pointer_ms": {
+          "title": "Pointer Ms",
+          "type": "number"
+        },
+        "software_ms": {
+          "title": "Software Ms",
+          "type": "number"
+        }
+      },
+      "required": [
+        "tracking_ms",
+        "pointer_ms",
+        "software_ms"
+      ],
+      "title": "LatencySummary",
+      "type": "object"
+    },
+    "RecognitionDiagnostics": {
+      "properties": {
+        "enabled": {
+          "title": "Enabled",
+          "type": "boolean"
+        },
+        "actions": {
+          "title": "Actions",
+          "type": "integer"
+        },
+        "error": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Error"
+        }
+      },
+      "required": [
+        "enabled",
+        "actions",
+        "error"
+      ],
+      "title": "RecognitionDiagnostics",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "running": {
+      "title": "Running",
+      "type": "boolean"
+    },
+    "error": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Error"
+    },
+    "processed_frames": {
+      "title": "Processed Frames",
+      "type": "integer"
+    },
+    "callback_latency_p95": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/LatencySummary"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "last_timestamps_ns": {
+      "anyOf": [
+        {
+          "maxItems": 3,
+          "minItems": 3,
+          "prefixItems": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "integer"
+            },
+            {
+              "type": "integer"
+            }
+          ],
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Last Timestamps Ns"
+    },
+    "recognition": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/RecognitionDiagnostics"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    }
+  },
+  "required": [
+    "running",
+    "error",
+    "processed_frames",
+    "callback_latency_p95",
+    "last_timestamps_ns"
+  ],
+  "title": "DiagnosticsResult",
+  "type": "object"
+}

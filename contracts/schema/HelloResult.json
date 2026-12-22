@@ -1,0 +1,27 @@
+{
+  "properties": {
+    "protocol": {
+      "const": 1,
+      "title": "Protocol",
+      "type": "integer"
+    },
+    "version": {
+      "title": "Version",
+      "type": "string"
+    },
+    "capabilities": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Capabilities",
+      "type": "array"
+    }
+  },
+  "required": [
+    "protocol",
+    "version",
+    "capabilities"
+  ],
+  "title": "HelloResult",
+  "type": "object"
+}

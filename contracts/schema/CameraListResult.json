@@ -1,0 +1,46 @@
+{
+  "$defs": {
+    "CameraInfo": {
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "instance_id": {
+          "title": "Instance Id",
+          "type": "string"
+        },
+        "device_class": {
+          "title": "Device Class",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "instance_id",
+        "device_class"
+      ],
+      "title": "CameraInfo",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "devices": {
+      "items": {
+        "$ref": "#/$defs/CameraInfo"
+      },
+      "title": "Devices",
+      "type": "array"
+    },
+    "note": {
+      "title": "Note",
+      "type": "string"
+    }
+  },
+  "required": [
+    "devices",
+    "note"
+  ],
+  "title": "CameraListResult",
+  "type": "object"
+}

@@ -21,7 +21,7 @@ setup:
     {{py}} tools/fetch_models.py
 
 # everything that must be green before a milestone ends
-check: lint typecheck test
+check: lint typecheck test schema-check
 
 # all tests that are safe to run unattended
 test: test-engine test-ui
@@ -81,6 +81,9 @@ bench-live:
 # regenerate JSON Schema and TypeScript types from the engine models
 schema:
     uv run --project engine python tools/gen_contracts.py
+
+schema-check:
+    uv run --project engine python tools/gen_contracts.py --check
 
 build-engine:
     uv run --project engine pyinstaller engine/easywork.spec --noconfirm
