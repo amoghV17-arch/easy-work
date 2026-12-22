@@ -1,0 +1,13 @@
+{
+  "properties": {
+    "subscribed": {
+      "title": "Subscribed",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "subscribed"
+  ],
+  "title": "PreviewResult",
+  "type": "object"
+}

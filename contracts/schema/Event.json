@@ -1,0 +1,31 @@
+{
+  "properties": {
+    "v": {
+      "const": 1,
+      "default": 1,
+      "title": "V",
+      "type": "integer"
+    },
+    "type": {
+      "const": "evt",
+      "default": "evt",
+      "title": "Type",
+      "type": "string"
+    },
+    "event": {
+      "title": "Event",
+      "type": "string"
+    },
+    "data": {
+      "additionalProperties": true,
+      "title": "Data",
+      "type": "object"
+    }
+  },
+  "required": [
+    "event",
+    "data"
+  ],
+  "title": "Event",
+  "type": "object"
+}

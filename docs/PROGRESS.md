@@ -4,7 +4,7 @@ Updated by the `ew-milestone-done` skill. The plan is `MASTER-PLAN.md`. Gates ar
 
 ## Current focus
 
-Milestone: M1 Technical spike (done). M2 Engine core is next.
+Milestone: M2 Engine core (done). M3 Air mouse is next.
 
 ## Milestones
 
@@ -12,7 +12,7 @@ Milestone: M1 Technical spike (done). M2 Engine core is next.
 |---|---|---|---|---|
 | M0 | Bootstrap | done | 2026-12-20 | Local checks and desktop launch pass. [Windows CI passed](https://github.com/amoghV17-arch/easy-work/actions/runs/50644030566). |
 | M1 | Technical spike | done | 2026-12-21 | G0 passed with the deferrals in ADR 0003. See `docs/spikes/m1.md`. |
-| M2 | Engine core | not started | | |
+| M2 | Engine core | done | 2026-12-22 | Live tracking, cursor and lifecycle checks completed. See the [live run](benchmarks/2026-12-22-m2-live-camera.md) and [engine build](benchmarks/2026-12-22-m2-engine-build.md). |
 | M3 | Air mouse | not started | | Gate G1 is judged here |
 | M4 | Gesture engine and actions | not started | | Needs G1 |
 | M5 | Desktop shell | not started | | Needs G1 |
@@ -44,10 +44,11 @@ Status values: not started, in progress, done, optional, separate track.
 | 0001 | Stack and process model | accepted |
 | 0002 | TypeScript compatibility | accepted |
 | 0003 | Defer two G0 evidence items | accepted |
+| 0004 | M2 camera and action defaults | accepted |
 
 ## Learning
 
-Cards written: 19 for M0 and 18 for M1. Run `just learn-due` for cards to review.
+Cards written: 19 for M0, 18 for M1 and 13 for M2. Run `just learn-due` for cards to review.
 
 ## Open questions for the owner
 

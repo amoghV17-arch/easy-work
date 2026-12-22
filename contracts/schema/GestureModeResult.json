@@ -1,0 +1,13 @@
+{
+  "properties": {
+    "running": {
+      "title": "Running",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "running"
+  ],
+  "title": "GestureModeResult",
+  "type": "object"
+}

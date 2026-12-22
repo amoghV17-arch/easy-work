@@ -1,0 +1,18 @@
+{
+  "properties": {
+    "seq": {
+      "title": "Seq",
+      "type": "integer"
+    },
+    "jpeg_base64": {
+      "title": "Jpeg Base64",
+      "type": "string"
+    }
+  },
+  "required": [
+    "seq",
+    "jpeg_base64"
+  ],
+  "title": "PreviewFrameData",
+  "type": "object"
+}
